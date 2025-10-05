@@ -14,7 +14,8 @@ from typing import Any, Callable, List, Tuple, Union
 
 from sklearn.metrics import auc, mean_absolute_error, mean_squared_error, precision_recall_curve, r2_score,\
     roc_auc_score, accuracy_score, log_loss, roc_curve, average_precision_score, f1_score, precision_score, recall_score
-from scipy import interp
+import numpy as np
+interp = np.interp
 import torch
 import torch.nn as nn
 from torch.optim import Adam, Optimizer

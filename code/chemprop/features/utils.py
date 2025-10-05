@@ -10,12 +10,11 @@ from rdkit.Chem import PandasTools
 
 def save_features(path: str, features: List[np.ndarray]) -> None:
     """
-    Saves features to a compressed :code:`.npz` file with array name "features".
-
-    :param path: Path to a :code:`.npz` file where the features will be saved.
-    :param features: A list of 1D numpy arrays containing the features for molecules.
+    Saves features to a compressed .npz file with array name "features".
+    Supports lists of arrays with varying shapes.
     """
-    np.savez_compressed(path, features=features)
+    np.savez_compressed(path, features=np.array(features, dtype=object))
+
 
 
 def load_features(path: str) -> np.ndarray:

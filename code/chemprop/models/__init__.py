@@ -1,5 +1,5 @@
 from .model import MoleculeModel
-from .mpn import MPN, MPNEncoder
+from .mpn_att import MPN, MPNEncoder
 from .attention import MultiBondAttention, MultiBondFastAttention, MultiAtomAttention, SublayerConnection
 
 __all__ = [
